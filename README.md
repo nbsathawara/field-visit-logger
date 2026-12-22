@@ -76,7 +76,7 @@ Run unit tests with:
 ---
 
 ## Demo
-[Watch the screen recording](../docs/field-visit-logger-demo.mp4)
+[Watch the screen recording](https://github.com/nbsathawara/field-visit-logger/blob/main/docs/field-visit-logger-demo.mp4)
 
 ---
 
