@@ -76,7 +76,11 @@ Run unit tests with:
 ---
 
 ## Demo
-[Watch the screen recording](https://drive.google.com/file/d/1fie-QszLc4mAseNjBQOBs_5Xsmj2sI_-/view?usp=drive_link)
+
+
+https://github.com/user-attachments/assets/3d7d89dc-6759-4e76-add1-381ab672adfc
+
+
 
 ---
 
